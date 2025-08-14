@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
         - name: demo-container
-          image: nginx:latest
+          image: nginx:1.25.0
           ports:
             - containerPort: 80
